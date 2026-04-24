@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Shri Mahaviraj</title>
+    <meta name="description" content="Explore our wide range of yarns, embroidery threads, crochet hooks, needles, and craft kits at Shri Mahaviraj.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background-color: var(--color-green);
+            color: var(--color-white);
+            text-align: center;
+            padding: 4rem 5%;
+        }
+        .page-header h1 {
+            color: var(--color-white);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-section {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .product-category {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            margin-bottom: 5rem;
+        }
+        
+        .product-category:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        
+        .product-image {
+            flex: 1;
+        }
+        
+        .product-image img {
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+            height: 400px;
+            width: 100%;
+            object-fit: cover;
+        }
+        
+        .product-details {
+            flex: 1;
+        }
+        
+        .product-details h2 {
+            font-size: 2.2rem;
+            color: var(--color-green-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .product-details p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .sub-items {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        .sub-item {
+            background-color: var(--color-cream-dark);
+            padding: 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .sub-item::before {
+            content: '✿';
+            color: var(--color-pink-dark);
+        }
+        
+        .inquiry-banner {
+            background-color: var(--color-cream-dark);
+            text-align: center;
+            padding: 3rem;
+            border-radius: var(--border-radius);
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 900px) {
+            .product-category,
+            .product-category:nth-child(even) {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .product-image img {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo">Shri<span>Mahaviraj</span></a>
+                <span class="logo-tagline">Wholesale & Retail Yarn & Craft Supplies</span>
+            </div>
+            <nav>
+                <button class="mobile-menu-btn">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Our Craft Collections</h1>
+            <p>Premium supplies for every creator. Browse our categories below.</p>
+        </div>
+
+        <section class="product-section">
+            
+            <div class="category-grid">
+                
+                <!-- 1. Yarns -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/yarns.png" alt="Yarns">
+                    </div>
+                    <div class="category-info">
+                        <h3>🧶 Yarns</h3>
+                        <p>Explore our premium selection including Wool Yarn, Milk Cotton Yarn, T-Shirt Yarn, Chunky Yarn, Raffia Yarn, and Classic 4-Ply Yarn.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- 2. Embroidery Threads -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/embroidery.png" alt="Embroidery Threads">
+                    </div>
+                    <div class="category-info">
+                        <h3>🧵 Embroidery Threads</h3>
+                        <p>Vibrant threads for every project. Available in plain solid colours, shaded/multicolour options, and convenient 50-skein sets.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- 3. Crochet Hooks -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/tools.png" alt="Crochet Hooks">
+                    </div>
+                    <div class="category-info">
+                        <h3>🪝 Crochet Hooks</h3>
+                        <p>Comfortable, ergonomic hooks to keep you crafting longer. Available in popular sizes including 3mm, 3.5mm, and 4mm.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- 4. Knitting Needles -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/tools.png" alt="Knitting Needles">
+                    </div>
+                    <div class="category-info">
+                        <h3>🥢 Knitting Needles</h3>
+                        <p>Smooth, durable knitting needles perfect for both beginners and advanced knitters. Various lengths and gauges available.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- 5. Embroidery Hoops & Stands -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/embroidery.png" alt="Embroidery Hoops & Stands">
+                    </div>
+                    <div class="category-info">
+                        <h3>🖼️ Embroidery Hoops & Stands</h3>
+                        <p>Secure your work with our sturdy frames. Featuring ABS Plastic Hoops in oval shapes and multiple sizes, plus adjustable wooden stands.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- 6. Punch Craft Supplies -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/craft_kits.png" alt="Punch Craft Supplies">
+                    </div>
+                    <div class="category-info">
+                        <h3>✨ Punch Craft Supplies</h3>
+                        <p>Everything you need for modern punch needle art, including adjustable needles, monk's cloth, and tracing patterns.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- 7. Craft Kits -->
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="assets/images/craft_kits.png" alt="Craft Kits">
+                    </div>
+                    <div class="category-info">
+                        <h3>🎁 Craft Kits</h3>
+                        <p>All-in-one DIY kits perfect for gifting or starting a new hobby. Complete with materials, patterns, and instructions.</p>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: auto; align-self: flex-start;">Enquire Now</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="inquiry-banner">
+                <h3 style="font-size: 1.8rem; color: var(--color-green-dark); margin-bottom: 1rem;">Interested in Purchasing?</h3>
+                <p style="margin-bottom: 2rem;">We'd love to help you find exactly what you need. Please contact our shop directly to inquire about product availability or to place an order.</p>
+                <a href="contact.html" class="btn btn-primary">Contact the Shop</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Shri<span>Mahaviraj</span></div>
+            <p>Premium Yarn & Craft Supplies</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shri Mahaviraj. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

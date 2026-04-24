@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Shri Mahaviraj</title>
+    <meta name="description" content="Learn more about the story behind Shri Mahaviraj, your trusted local craft supplies shop.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background-color: var(--color-green);
+            color: var(--color-white);
+            text-align: center;
+            padding: 4rem 5%;
+        }
+        .page-header h1 {
+            color: var(--color-white);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .story-container {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 0 5%;
+        }
+        
+        .story-image {
+            width: 100%;
+            border-radius: var(--border-radius);
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-lg);
+            height: 400px;
+            object-fit: cover;
+        }
+        
+        .story-content p {
+            font-size: 1.15rem;
+            margin-bottom: 1.5rem;
+            color: var(--color-text-dark);
+        }
+        
+        .story-content p.lead {
+            font-size: 1.4rem;
+            color: var(--color-green-dark);
+            font-weight: 500;
+            margin-bottom: 2rem;
+            font-family: var(--font-heading);
+        }
+        
+        .values-section {
+            background-color: var(--color-cream-dark);
+            padding: 5rem 5%;
+            margin-top: 4rem;
+        }
+        
+        .values-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .value-card {
+            background: var(--color-white);
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+        
+        .value-icon {
+            font-size: 2.5rem;
+            color: var(--color-pink-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .value-card h3 {
+            color: var(--color-green-dark);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo">Shri<span>Mahaviraj</span></a>
+                <span class="logo-tagline">Wholesale & Retail Yarn & Craft Supplies</span>
+            </div>
+            <nav>
+                <button class="mobile-menu-btn">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Our Story</h1>
+            <p>A passion for crafting, woven into every thread.</p>
+        </div>
+
+        <section class="story-container">
+            <img src="assets/images/about.png" alt="Shri Mahaviraj Shop Interior" class="story-image">
+            
+            <div class="story-content">
+                <p class="lead">Shri Mahaviraj is a trusted name in yarn and craft supplies, serving both wholesale and retail customers.</p>
+                
+                <p>We stock a wide range of premium quality yarns, embroidery threads, hooks, needles, hoops, and craft kits — everything a crafter needs under one roof.</p>
+                
+                <p>Whether you're a hobbyist or a professional, we have the right supplies for you. Visit us in-store or contact us to place your order.</p>
+            </div>
+        </section>
+
+        <section class="values-section">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🧶</div>
+                    <h3>Premium Quality</h3>
+                    <p>We source only the best materials from trusted suppliers, ensuring your creations last a lifetime.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h3>Curated Variety</h3>
+                    <p>From unique chunky yarns to specialized punch craft tools, we carry hard-to-find items you will love.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Expert Advice</h3>
+                    <p>We are crafters too! We are always ready to help you match colors, pick the right tools, and give advice on your projects.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Shri<span>Mahaviraj</span></div>
+            <p>Premium Yarn & Craft Supplies</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shri Mahaviraj. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
